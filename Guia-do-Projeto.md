@@ -5,7 +5,7 @@ python agenda.py
 - Cadastrar, listar, buscar e remover contatos
 
 ## Divisão do trabalho
-- Thiago Peixoto (Pessoa A): estrutura inicial, cadastro e listagem
+- Thiago Peixoto Garcia (Pessoa A): estrutura inicial, cadastro e listagem
 - Pedro Henrique Sousa Lima (Pessoa B): busca e remoção
 
 ## Como contribuir
